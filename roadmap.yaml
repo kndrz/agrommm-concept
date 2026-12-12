@@ -2,7 +2,7 @@
 project: agrommm
 name: Agro MMM demo site
 description: "Concept website for a friend's soil-supplement company, live at https://agrommmdemo.denaskinderis.lt (GitHub Pages, public repo)."
-next: "Owner: map-page pricing (Needs you, agrommm/map-pricing). Waiting on Agro MMM: real doses per crop; before going official: paid Open-Meteo + tile provider, host with headers, agronomist check of 8 C / 10 mm rules"
+next: "Pricing settled (you keep map and calculator as is). Waits on Agro MMM: real doses per crop. Before going official: paid Open-Meteo + tile provider, host with headers, agronomist check of 8 C / 10 mm rules"
 milestones:
   - code: A
     name: Demo live
@@ -46,3 +46,5 @@ milestones:
         proof: "gate green (329 unit tests, 31 pages); live 2026-12-10: /isbandykite-1-ha/, /ar-laikas-naudoti/ (Open-Meteo 200, Alytus 0.2 C), trial map on /rezultatai/"
       - key: c-doses
         name: "Real doses per crop from Agro MMM"
+        status: stuck
+        waiting_on: "Agro MMM: real doses per crop"
